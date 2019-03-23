@@ -1,7 +1,7 @@
 Welcome to the qppcad wiki!
 
 Contents:
-1. Overview
+1. [Overview](Overview)
 2. File formats
 3. Basic functionality
 4. Python console
