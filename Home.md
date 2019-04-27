@@ -5,7 +5,8 @@ Contents:
 2. [File formats](File-formats)
 3. [Basic functionality](Basic-functionality)
 4. [Python console](Python-console)
-3. [Embedded cluster tools](Embedded-cluster-tools)
-4. Animation tools
-5. Structure similarity
+4. [Embedded cluster tools](Embedded-cluster-tools)
+5. [SFlow](SFlow)
+6. Animation tools
+7. Structure similarity
 
