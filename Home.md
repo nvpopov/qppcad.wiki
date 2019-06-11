@@ -4,9 +4,10 @@ Contents:
 1. [Overview](Overview)
 2. [File formats](File-formats)
 3. [Basic functionality](Basic-functionality)
-4. [Python console](Python-console)
-4. [Embedded cluster tools](Embedded-cluster-tools)
-5. [SFlow](SFlow)
-6. Animation tools
-7. Structure similarity
+5. [Examples of usage](Examples of usage)
+6. [Python console](Python-console)
+7. [Embedded cluster tools](Embedded-cluster-tools)
+8. [SFlow](SFlow)
+9. Animation tools
+10. Structure similarity
 
